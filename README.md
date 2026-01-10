@@ -6,8 +6,6 @@ This project implements a secure image encryption and decryption system using **
 
 ##  Team Members
 * **Graceson Chankacherry Jogy** (23CC1020)
-* **Vyoma Gautam Gedia** (23CC1009)
-* **Nachiket Shridhar Gowda** (23CC1024)
 
 **Supervisor:** Dr. Sumithra T V  
 **Institution:** Ramrao Adik Institute of Technology (RAIT)
