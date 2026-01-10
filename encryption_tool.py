@@ -1,11 +1,10 @@
 import numpy as np
 import cv2
 import matplotlib.pyplot as plt
-from google.colab import files
 from skimage.metrics import peak_signal_noise_ratio as psnr
 from skimage.metrics import structural_similarity as ssim
 uploaded = files.upload()
-filename = next(iter(uploaded))
+filename = 'input_image.jpg' 
 img = cv2.imread(filename, cv2.IMREAD_GRAYSCALE)
 if img is None:
     raise ValueError("Could not load image.")
